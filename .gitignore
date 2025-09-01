@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.exe
+mcmc
+*mcmc.RData
+gvb_data
+r_packages/
+rcpp_cache/
+tilted_s
+tilted_g
